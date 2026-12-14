@@ -1,0 +1,14 @@
+{
+"name": "schweedy-darts",
+"version": "87.0.0",
+"description": "Schweedy-DARTS v87 Android BLE Edition",
+"private": true,
+"dependencies": {
+"@capacitor-community/bluetooth-le": "^6.0.0",
+"@capacitor/android": "^6.0.0",
+"@capacitor/core": "^6.0.0"
+},
+"devDependencies": {
+"@capacitor/cli": "^6.0.0"
+}
+}
