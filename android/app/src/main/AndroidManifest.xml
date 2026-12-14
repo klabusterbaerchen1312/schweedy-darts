@@ -1,3 +1,19 @@
+<uses-permission android:name="android.permission.INTERNET" />
+
+<!-- Bluetooth Low Energy (Android 12 / API 31+) -->
+<uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+    android:usesPermissionFlags="neverForLocation" />
+<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+<!-- Bluetooth & Standort (Android 6 bis Android 11 / API <= 30) -->
+<uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+<!-- BLE-Hardware als unterstützt markieren -->
+<uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+
 <application
     android:allowBackup="true"
     android:icon="@mipmap/ic_launcher"
@@ -28,23 +44,6 @@
         android:grantUriPermissions="true">
         <meta-data
             android:name="android.support.FILE_PROVIDER_PATHS"
-            android:resource="@xml/file_paths"></meta-data>
+            android:resource="@xml/file_paths" />
     </provider>
 </application>
-
-<!-- Permissions -->
-<uses-permission android:name="android.permission.INTERNET" />
-
-<!-- Bluetooth Low Energy (Android 12 / API 31+) -->
-<uses-permission android:name="android.permission.BLUETOOTH_SCAN"
-    android:usesPermissionFlags="neverForLocation" />
-<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
-
-<!-- Bluetooth & Standort (Android 6 bis Android 11 / API <= 30) -->
-<uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
-<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
-<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-
-<!-- BLE-Hardware als unterstützt markieren -->
-<uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
